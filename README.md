@@ -1,6 +1,6 @@
 # ScreenLock
 
-Android app that locks the touchscreen, so a person's touches can't interfere while something else drives the phone (an agent over adb, or [Phone Relay](https://github.com/ThomasWCode/Phone-Relay)). Input sent over adb or by other accessibility services keeps working while it is locked. Built for sideloading (target device: Samsung Galaxy S24; minimum Android 14).
+Android app that locks the touchscreen, so a person's touches can't interfere while something else drives the phone (an agent over adb, or [Phone Relay](https://github.com/werkeln/Phone-Relay)). Input sent over adb or by other accessibility services keeps working while it is locked. Built for sideloading (target device: Samsung Galaxy S24; minimum Android 14).
 
 ## How it works
 
